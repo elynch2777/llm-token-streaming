@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools", "wheel", "poetry-core"]
+build-backend = "setuptools.build_meta"
+
+[tool.poetry]
+name = "llm"
+version = "1.0.1"
+description = "Token streaming microservice created by raster.ai"
+authors = ["Elliott Lynch <elynch@modelsrus.ai>"]
+license = "None"
+homepage = "https://github.com/elynch2777/llm-token-streaming"
+repository = "https://github.com/elynch2777/llm-token-streaming/"
+keywords = ["llm", "model serving", "genai", "ai", "streaming"]
+
+[tool.poetry.dependencies]
+python = "^3.6"
+pandas = "^1.0.0"
+boto3 = "^1.0.0"
+flask = "^1.0.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2.4"
+mypy = "^0.910"
+
+[tool.poetry.scripts]
+llm = "llm:main"
+
+[tool.poetry.include]
+include = ["/var/www/html/flaskapp/templates/templates/*.html"]
