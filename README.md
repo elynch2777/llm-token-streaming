@@ -6,6 +6,15 @@ The goal of this project is to **demystify LLM serving** by showing how token st
 
 ---
 
+## Running with Docker
+
+This project includes a simple production-style setup using Docker Compose,
+with nginx acting as a reverse proxy in front of the Flask application.
+
+```bash
+docker compose up --build
+```
+
 ## Why this exists
 
 Most LLM demos return a full response only after generation is complete. In real-world systems, this leads to:
